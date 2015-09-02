@@ -21,3 +21,9 @@ require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
+
+```bash
+ls -l *.fasta
+grep ">" *.fasta
+echo "scaffold_1" | pullseq -i scaffolds.fasta -N
+```
