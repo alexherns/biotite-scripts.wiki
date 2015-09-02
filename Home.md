@@ -8,13 +8,13 @@ Here I'll demonstrate use of a list:
 
 
 ***
-'''Python
+```python
 def generate_kmers(s, k):
 	output= []
 	for i in range(len(s)-k+1):
 		output.append(s[i:i+k])
 	return sorted(output)
-'''
+```
 
 ```ruby
 require 'redcarpet'
