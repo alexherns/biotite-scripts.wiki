@@ -15,3 +15,9 @@ Here I'll demonstrate use of a list:
 			output.append(s[i:i+k])
 		return sorted(output)
 '''
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
