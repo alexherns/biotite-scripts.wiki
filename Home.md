@@ -29,4 +29,4 @@ echo "scaffold_1" | pullseq -i scaffolds.fasta -N
 ```
 ***
 # Section for scripts
-## [[Fasta Processing|WikiLink]]
+## [[Fasta Processing|Fasta Processing]]
