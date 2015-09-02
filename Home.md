@@ -27,3 +27,6 @@ ls -l *.fasta
 grep ">" *.fasta
 echo "scaffold_1" | pullseq -i scaffolds.fasta -N
 ```
+***
+# Section for scripts
+## [[Fasta Processing|WikiLink]]
